@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/alecthomas/kong v1.17.0
-	github.com/getkin/kin-openapi v0.153.0
+	github.com/getkin/kin-openapi v0.154.0
 	github.com/go-fuego/fuego v0.21.0
 	github.com/miekg/dns v1.1.74
 	github.com/otiai10/copy v1.14.1
